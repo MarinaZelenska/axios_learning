@@ -5,6 +5,7 @@ on:
     branches:
       - main
       - jest_hw
+      - hw_15
   pull_request:
     branches:
       - main
